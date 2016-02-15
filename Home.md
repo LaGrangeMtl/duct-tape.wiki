@@ -1,1 +1,1 @@
-Fixed to common problems. Damn IE !
+Fixes to common problems. Damn IE !
