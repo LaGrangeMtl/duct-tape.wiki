@@ -7,15 +7,15 @@ ns.scrollToElem = (el, offset = 0) => {
     const $el = $(el);
     const st = $(window).scrollTop();
     const scroll = {
-	y: st,
+        y: st,
     };
 
     gsap.TweenMax.to(scroll, 0.6, {
 	y: $el.offset().top + offset,
 	ease: gsap.Cubic.easeInOut,
 	onUpdate: () => {
-	    $(window).scrollTop(scroll.y);
-	},
+            $(window).scrollTop(scroll.y);
+        },
     });
 };
 ```
